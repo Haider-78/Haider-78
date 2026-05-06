@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=yashverma148&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=Haider-78&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 
 </div>
 
