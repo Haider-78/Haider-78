@@ -2,7 +2,10 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:2563EB,100:06B6D4&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Syed%20Haider%20Ali%20Jafri&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20SQL%20%7C%20Python%20%7C%20Power%20BI%20%7C%20Tableau&descAlignY=57&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=900&lines=Aspiring%20Data%20Analyst%7CSQL%20%E2%80%A2%20Python%20%E2%80%A2%20Power%20BI%20%E2%80%A2%20Tableau%7CTurning%20Raw%20Data%20into%20Insights%7CDashboard%20Design%20%E2%80%A2%20Data%20Cleaning%20%E2%80%A2%20KPI%20Analysis" alt="Typing SVG" />
+<!-- ═══════════════════  ANIMATED TYPING  ═══════════════════ -->
+<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2000&pause=700&color=00D4FF&center=true&vCenter=true&width=950&lines=%F0%9F%93%8A+Aspiring+Data+Analyst+%7C+BCA+%40+St.+Andrews;%F0%9F%A7%A0+SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI+%E2%80%A2+Tableau+%E2%80%A2+Excel;%F0%9F%93%88+Turning+Raw+Data+into+Powerful+Decisions;%F0%9F%8F%86+Dashboard+Design+%E2%80%A2+KPI+Analysis+%E2%80%A2+BI+Reports;%F0%9F%9A%80+Building+Insights+That+Drive+Action" alt="Typing SVG" />
+<br/><br/>
 
 <br/>
 
